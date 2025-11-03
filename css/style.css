@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+body {
+    font-family: "Roboto", sans-serif;
+}
+.custom-bg-color {
+    background-color: #08005e !important;
+}
+.ds-text {
+    color: #08005e !important;
+}
+.logo {
+    font-size: 36px;
+}
+.up-down {
+    animation: up-down 2s ease-in-out alternate-reverse infinite;
+}
+@keyframes up-down {
+    0% {
+        transform: translateY(10px);
+    }
+    100% {
+        transform: translateY(-10px);
+    }
+}
+
+.btn-about {
+    color: #1acc8d !important;
+   background-color: #1acc8e0e !important;
+   font-size: 18px;
+   padding: 6px 22px;
+   border: none;
+   border-radius: 6px;
+}
+.iconbox {
+    background-color:#1acc8e1e !important;
+    height: 76px;
+    width: 76px;
+    display: grid;
+    place-content: center;
+    transition: 0.5s ease-in-out;
+}
+
+.iconbox i {
+    font-size: 30px;
+    color: #08005e;
+    transition: 0.5s ease-in-out;
+
+}
+
+.d-flex:hover .hover-1 {
+    color: #1acc8d;
+}
+@media(min-width:768px) {
+    .toup {
+        transform: translateY(-30px);
+    }
+}
+.card:hover .iconbox i {
+      color: white;
+}
+.card:hover .iconbox {
+    background-color: #1acc8d !important;
+}
+
+.bg-cs-about {
+    background-color: rgb(233, 237, 240);
+}
+.bg-cs-about-s {
+    background-color: white;
+}
+.bg-counter {
+    background-color: rgba(0, 89, 255, 0.034);
+}
+.card {
+    border: none;
+} 
+
+.about-dng {
+    padding-top: 90px;
+}
+
+.bu-icon i {
+    font-size: 30px;
+    padding-right: 8px;
+    color: #1acc8d;
+}
+
+.logo-card {
+    gap: 16px;
+}
+
+
+.logo-card i {
+    font-size: 30px;
+    color:rgba(223, 168, 15, 0.863);
+    padding-left: 10px;
+}
+
+.bi-infinity {
+    color: rgba(0, 0, 255, 0.76) !important;
+}
+
+.bi-mortarboard {
+    color: rgb(250, 47, 74) !important;
+}
+
+.bi-gear {
+    color: violet !important;
+}
+
+.bi-shuffle {
+    color: rgba(13, 105, 243, 0.76) !important;
+}
+
+.bi-star {
+    color: rgb(221, 172, 50) !important;
+}
+
+.bi-x-diamond {
+    color: turquoise !important;
+}
+
+.bi-camera-video {
+    color: blue !important;
+}
+
+.bi-command {
+    color: rgba(100, 66, 2, 0.651) !important;
+}
+
+.bi-dribbble {
+    color: rgba(134, 13, 13, 0.829) !important;
+}
+
+.bi-activity {
+    color: rgba(255, 0, 0, 0.644) !important;
+}
+
+.bi-brightness-high {
+    color: #1acc8d !important;
+}
+.logo-card:hover {
+    border-color: #1acc8d !important;
+}
+
+.logo-card:hover p {
+    color: #1acc8d !important;
+}
+.card-counter h5 {
+    font-size: 30px;
+}
+
+.card-counter i {
+    font-size: 20px;
+    color: #1acc8d;
+}
+
+.counter-icon-box {
+    height: 50px;
+    width: 50px;
+    background-color:rgba(255, 255, 255);
+    border: 1px solid rgba(0, 0, 0, 0.027);
+    margin-top: -40px;
+}
+
+.borders {
+    border: 1px solid rgba(0, 0, 0, 0.13);
+}
+
+.line-text {
+    color: rgba(0, 0, 0, 0.363);
+    margin: 6px;
+}
+
+#photo img{
+    width: 100%;
+     padding: 50px;
+}
+
+.bg-text {
+    color: #08005e !important;
+    padding-left: 16px;
+}
+.container-id {
+    background-color: white;
+    padding: 30px; 
+}
+
+.right-side {
+    padding: 70px; 
+    color: rgba(0, 0, 0, 0.671);
+}
+
+.right-side h3 {
+    color: #08005e;
+}
+
+
+.right-side ul li {
+     list-style: none;
+     margin: 10px;
+}
+
+.right-side ul li i {
+    padding: 6px;
+    color: #1acc8d;
+}
+
+
+.contact-top::after {
+    position: absolute;
+    content: "";
+    width: 150px;
+    height: 1px;
+    background-color: #1acc8d;
+    left: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.contact-top {
+    color: rgba(0, 0, 0, 0.507);
+}
+
+.gallery-iteam img {
+    transition: 0.4s ease-in-out;
+}
+
+.gallery-iteam:hover img {
+     transform: scale(1.1);
+}
+
+#review {
+    min-height: 30vh;
+    background-image: linear-gradient(rgba(7, 5, 88, 0.575),rgba(7, 5, 88, 0.575)), url('../image/download.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.client-image {
+    width: 150px;
+    height: 150px;
+    border: 8px solid rgba(7, 5, 88, 0.575);
+}
+
+.Clients ul {
+    gap: 10px;
+}
+
+
+.Clients li {
+    list-style: none;
+    color: gold;
+}
+
+.member-info {
+    width: 90%;
+    background-color: white;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 50%);
+}
+
+.Clients ul li i {
+    color: gold;
+}
+
+.team-member ul li {
+    padding: 4px;
+}
+
+.team-member:hover ul li i {
+    color: #1acc8d !important;
+}
+
+.member-info h6 {
+    color: #08005e;
+}
+.member-info p {
+    color: rgba(0, 0, 0, 0.521);
+    font-size: 14px;
+}
+
+.d-flex li i {
+    color: rgba(0, 0, 0, 0.418);
+}
+
+.d-flex li {
+    list-style: none;
+}
+
+.team-style {
+    color: rgba(0, 0, 0, 0.452);
+}
+
+.team-style::after {
+    position: absolute;
+    content: "";
+    width: 150px;
+    height: 1px;
+    transform: translateY(-50%);
+    background-color: #1acc8d !important;
+    left: 80px;
+    top: 50%;
+}
+
+.bg-questions {
+    background-color: rgba(0, 110, 255, 0.082) !important;
+}
+
+.arrow {
+   transition: 3s ease-in-out;
+}
+
+.arrow.active {
+    transform: rotate(90deg);
+}
+
+.card:hover a {
+    color: #1acc8d;
+} 
+.bi-question-circle {
+    color: #1acc8d;
+}
+
+.bi-chevron-right {
+    color: black;
+}
+
+.contact-icon-box {
+    height: 50px;
+    width: 50px;
+}
+.contact-info-box p {
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.contact-info-box h5 {
+    font-size: 20px;
+}
+
+.contact-icon-box i {
+    font-size: 25px;
+    color: #1acc8d;
+}
+
+.contact-iteam:hover .contact-icon-box {
+    background-color: #1acc8d;
+} 
+
+.contact-iteam:hover .contact-icon-box i {
+    color: #fff !important;
+}
